@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>José Elías González Ozuna - CV</title>
+    <link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+    <div class="cv-container">
+        <!-- Elementos flotantes de fondo -->
+        <div class="floating-elements">
+            <div class="floating-circle circle-1"></div>
+            <div class="floating-circle circle-2"></div>
+            <div class="floating-circle circle-3"></div>
+            <div class="floating-circle circle-4"></div>
+        </div>
+
+        <!-- Header principal -->
+        <header class="header">
+            <div class="header-content">
+                <div class="profile-circle">
+                    <span>JE</span>
+                </div>
+                
+                <h1 class="name-title" id="nameTitle"></h1>
+                
+                <div class="subtitle">
+                    <div class="job-title">
+                        <span class="highlight">✨</span>
+                        Ingeniero en Sistemas Computacionales
+                    </div>
+                    <div class="specialization">
+                        <span class="highlight">⚡</span>
+                        Especialista en Ciberseguridad
+                    </div>
+                </div>
+
+                <div class="contact-info">
+                    <div class="contact-item" data-type="location">
+                        Tuxtla Gutiérrez, Chiapas
+                    </div>
+                    <div class="contact-item" data-type="email">
+                        joseeliasgonzalezozuna@gmail.com
+                    </div>
+                    <div class="contact-item" data-type="phone">
+                        961 182 2438
+                    </div>
+                </div>
+
+                <button class="download-btn" onclick="downloadCV()">
+                    Descargar CV
+                </button>
+            </div>
+        </header>
+
+        <!-- Contenido principal -->
+        <main class="main-content">
+            <!-- Perfil Profesional -->
+            <section class="section" data-section="perfil">
+                <div class="card">
+                    <div class="card-content">
+                        <div class="section-header">
+                            <div class="section-icon">🎯</div>
+                            <h2 class="section-title">Perfil Profesional</h2>
+                        </div>
+                        <p class="profile-text">
+                            Ingeniero en Sistemas Computacionales con experiencia en desarrollo web, soporte técnico y mantenimiento
+                            de redes. Actualmente cursando una Maestría en Ciberseguridad, lo que complementa una sólida base
+                            técnica con un enfoque en la protección de sistemas y datos. Destacado por la organización,
+                            adaptabilidad y capacidad de trabajo en equipo multicultural. Apasionado por la tecnología, el
+                            aprendizaje continuo y la creación de soluciones prácticas e innovadoras.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Experiencia Profesional -->
+            <section class="section" data-section="experiencia">
+                <div class="section-header">
+                    <div class="section-icon">💼</div>
+                    <h2 class="section-title">Experiencia Profesional</h2>
+                </div>
+                
+                <div class="experience-grid">
+                    <!-- Camp Farley -->
+                    <div class="card experience-card">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <div class="job-info">
+                                    <h3 class="job-title-card">Asistente de Cocina</h3>
+                                    <div class="job-details">
+                                        <span class="company">Camp Farley</span>
+                                        <span class="separator">•</span>
+                                        <span class="location">Mashpee, Massachusetts</span>
+                                        <span class="separator">•</span>
+                                        <span class="period">2023–2025</span>
+                                    </div>
+                                </div>
+                                <div class="job-icon">👥</div>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Apoyo en la preparación de alimentos y procesos de limpieza en cocina</li>
+                                <li>Trabajo en equipos multiculturales en entornos de alta demanda</li>
+                                <li>Desarrollo de disciplina, gestión del tiempo y colaboración en ambientes de presión</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Distribuidora Mercantil -->
+                    <div class="card experience-card">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <div class="job-info">
+                                    <h3 class="job-title-card">Desarrollador Web</h3>
+                                    <div class="job-details">
+                                        <span class="company">Distribuidora Mercantil del Sureste</span>
+                                        <span class="separator">•</span>
+                                        <span class="location">Tuxtla Gutiérrez, Chiapas</span>
+                                        <span class="separator">•</span>
+                                        <span class="period">2022</span>
+                                    </div>
+                                </div>
+                                <div class="job-icon">💻</div>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Desarrollo de aplicaciones web con JavaScript y React</li>
+                                <li>Mantenimiento y soporte a sistemas internos</li>
+                                <li>Implementación de mejoras para optimizar procesos administrativos</li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <!-- Tribunal de Justicia -->
+                    <div class="card experience-card">
+                        <div class="card-content">
+                            <div class="card-header">
+                                <div class="job-info">
+                                    <h3 class="job-title-card">Soporte Técnico</h3>
+                                    <div class="job-details">
+                                        <span class="company">Tribunal de Justicia Administrativa de Chiapas</span>
+                                        <span class="separator">•</span>
+                                        <span class="location">Tuxtla Gutiérrez, Chiapas</span>
+                                        <span class="separator">•</span>
+                                        <span class="period">2019–2020</span>
+                                    </div>
+                                </div>
+                                <div class="job-icon">🛡️</div>
+                            </div>
+                            <ul class="responsibilities">
+                                <li>Mantenimiento preventivo y correctivo de equipos de cómputo</li>
+                                <li>Limpieza de virus y soporte en redes locales</li>
+                                <li>Atención y resolución de incidencias tecnológicas para usuarios internos</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Educación -->
+            <section class="section" data-section="educacion">
+                <div class="section-header">
+                    <div class="section-icon">🎓</div>
+                    <h2 class="section-title">Educación</h2>
+                </div>
+                
+                <div class="education-grid">
+                    <div class="card education-card">
+                        <div class="card-content">
+                            <div class="education-header">
+                                <div class="education-icon">✨</div>
+                                <span class="education-status status-current">En Curso</span>
+                            </div>
+                            <h3 class="education-title">Maestría en Ciberseguridad</h3>
+                            <div class="education-details">
+                                <div class="institution">Universidad Autónoma de Guadalajara</div>
+                                <div class="period">2025– (En curso)</div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card education-card">
+                        <div class="card-content">
+                            <div class="education-header">
+                                <div class="education-icon">🎓</div>
+                                <span class="education-status status-completed">Completado</span>
+                            </div>
+                            <h3 class="education-title">Ingeniería en Sistemas Computacionales</h3>
+                            <div class="education-details">
+                                <div class="institution">Universidad Valle del Grijalva</div>
+                                <div class="period">2017–2020</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Habilidades Técnicas -->
+            <section class="section" data-section="habilidades">
+                <div class="section-header">
+                    <div class="section-icon">💻</div>
+                    <h2 class="section-title">Habilidades Técnicas</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <!-- Desarrollo y Programación -->
+                    <div class="card skills-card">
+                        <div class="card-content">
+                            <h3 class="skills-category">
+                                <span class="category-icon">🔧</span>
+                                Desarrollo y Programación
+                            </h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">JavaScript/TypeScript</span>
+                                        <span class="skill-percentage">90%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="90"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">React/Node.js</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Python</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">HTML/CSS</span>
+                                        <span class="skill-percentage">95%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="95"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Herramientas y Tecnologías -->
+                    <div class="card skills-card">
+                        <div class="card-content">
+                            <h3 class="skills-category">
+                                <span class="category-icon">🛠️</span>
+                                Herramientas y Tecnologías
+                            </h3>
+                            <div class="skills-list">
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Git/GitHub</span>
+                                        <span class="skill-percentage">85%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="85"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Docker</span>
+                                        <span class="skill-percentage">70%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="70"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">MySQL/MongoDB</span>
+                                        <span class="skill-percentage">75%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="75"></div>
+                                    </div>
+                                </div>
+                                <div class="skill-item">
+                                    <div class="skill-header">
+                                        <span class="skill-name">Linux/Windows Server</span>
+                                        <span class="skill-percentage">80%</span>
+                                    </div>
+                                    <div class="skill-bar">
+                                        <div class="skill-progress" data-width="80"></div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Habilidades Blandas -->
+            <section class="section" data-section="soft-skills">
+                <div class="section-header">
+                    <div class="section-icon">🧠</div>
+                    <h2 class="section-title">Habilidades Blandas</h2>
+                </div>
+
+                <div class="soft-skills-grid">
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🎯</div>
+                        <h4>Resolución de problemas</h4>
+                        <p>Capacidad analítica para identificar y solucionar desafíos técnicos complejos.</p>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">👥</div>
+                        <h4>Trabajo en equipo</h4>
+                        <p>Experiencia colaborando en entornos multiculturales y equipos diversos.</p>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">📚</div>
+                        <h4>Aprendizaje continuo</h4>
+                        <p>Pasión por mantenerse actualizado con las últimas tecnologías y metodologías.</p>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">⏰</div>
+                        <h4>Gestión del tiempo</h4>
+                        <p>Organización eficiente de tareas y cumplimiento de plazos establecidos.</p>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🗣️</div>
+                        <h4>Comunicación</h4>
+                        <p>Habilidad para explicar conceptos técnicos de manera clara y comprensible.</p>
+                    </div>
+                    <div class="soft-skill-item">
+                        <div class="soft-skill-icon">🔄</div>
+                        <h4>Adaptabilidad</h4>
+                        <p>Flexibilidad para ajustarse a nuevos entornos y metodologías de trabajo.</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="scripts/main.js"></script>
+</body>
+</html>
